@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta name="robots" content="noindex,nofollow">
+<script>(function(){var H="91f39d3ed5fbb8c4aafe0748b9f4a9de970658316cf5f40803e468a0211cdc37";try{if(localStorage.getItem("mdk")===H)return;localStorage.setItem("mdn",location.pathname);}catch(e){}location.replace("/login.html");})();</script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>麦兜 2–6 岁择校模型 · 行动与思想分线</title><style>
+:root{--ink:#141a26;--mut:#66707f;--line:#e6eaf1;--good:#1e7e4a;--warn:#b25e09;--bad:#b02a2a;
+--bg:#f4f6f9;--card:#fff;--acc:#2b6cb0;--deep:#101725;--teal:#2c7a7b;--amber:#d69e2e;--violet:#6b46c1}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:20px 16px 72px}
+header.top{background:linear-gradient(135deg,#101725 0%,#1b2b45 60%,#23406b 100%);color:#fff;padding:34px 16px 30px}
+header.top .wrap{padding:0}
+header.top h1{font-size:21px;letter-spacing:.5px}
+header.top p{font-size:13px;opacity:.72;margin-top:6px}
+header.top .headline{font-size:16px;margin-top:14px;padding:12px 16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;backdrop-filter:blur(4px)}
+nav{background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px;font-size:13px;position:sticky;top:0;z-index:9}
+nav a{color:var(--acc);text-decoration:none;margin-right:14px;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px;margin:16px 0;box-shadow:0 1px 3px rgba(16,23,37,.05)}
+h2{font-size:16.5px;margin-bottom:12px;color:var(--deep);letter-spacing:.3px}
+h3{font-size:15px;margin:14px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}
+ul{padding-left:20px} li{margin:4px 0;font-size:14px}
+.tag{display:inline-block;padding:2px 10px;border-radius:20px;font-size:12.5px;font-weight:600}
+.tag.good{background:#e3f3ea;color:var(--good)} .tag.warn{background:#fbeed7;color:var(--warn)} .tag.bad{background:#fbe3e3;color:var(--bad)}
+.mut{color:var(--mut);font-size:12.5px}
+img.chart{max-width:100%;border:1px solid var(--line);border-radius:14px;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+a{color:var(--acc)}
+.src li{font-size:12.5px;word-break:break-all}
+.kpi{font-size:26px;font-weight:700;color:var(--acc)}
+/* ---- 默会卡片系统 ---- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-size:13px;cursor:pointer;color:var(--mut);transition:all .18s ease;user-select:none}
+.chip:hover{transform:translateY(-1px);border-color:var(--acc)}
+.chip.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.chip b{font-weight:700}
+.chip .n{opacity:.55;font-size:11.5px;margin-left:4px}
+.pref{display:inline-flex;align-items:center;gap:6px;background:#eef2f9;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:12.5px;margin:3px 4px 0 0;color:#4a5568}
+.pref .dot{width:7px;height:7px;border-radius:50%;background:#63e6be}
+.pref .dot.open{background:#f6d365}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.sgrid{grid-template-columns:1fr}}
+.scard{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;border-left:5px solid var(--acc);transition:all .2s ease;position:relative;animation:rise .5s ease both}
+.scard:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(16,23,37,.10);border-color:#cdd6e4}
+@keyframes rise{from{transform:translateY(10px)}to{transform:none}}
+.scard.g{border-left-color:var(--good)} .scard.w{border-left-color:var(--amber)} .scard.b{border-left-color:#c8ccd2}
+.scard .nm{font-size:15.5px;font-weight:700;color:var(--deep)}
+.scard .tr{font-size:12px;color:var(--mut);margin-top:2px}
+.scard .score{position:absolute;top:14px;right:16px;font-size:24px;font-weight:800;color:var(--acc);line-height:1}
+.scard .score small{display:block;font-size:10px;color:var(--mut);font-weight:400;text-align:right}
+.scard .vd{margin-top:8px;font-size:12.5px}
+.scard .fee{margin-top:6px;font-size:12.5px;color:var(--mut)}
+.scard .dl{margin-top:5px;font-size:12px;font-weight:600;line-height:1.4}
+.scard .dl.hot{color:var(--warn)}
+.scard .dl.calm{color:var(--mut);font-weight:400}
+.bars{display:flex;gap:3px;margin-top:10px;height:6px}
+.bars i{flex:1;border-radius:3px;background:linear-gradient(90deg,var(--acc),#63b3ed);opacity:.85;display:block}
+.bars i.lo{background:#e2e8f0}
+.geo{margin-top:8px;font-size:11.5px;color:var(--mut);letter-spacing:2px}
+.geo b{color:var(--teal)}
+/* ---- 可打勾清单 ---- */
+.todo{list-style:none;padding-left:0}
+.todo li{display:flex;gap:9px;align-items:flex-start;font-size:14px}
+.todo input[type=checkbox]{margin-top:5px;width:16px;height:16px;flex:none;accent-color:var(--teal)}
+.todo li.done{opacity:.5;text-decoration:line-through}
+.lock{position:absolute;bottom:12px;right:14px;width:9px;height:9px;border-radius:50%;background:var(--amber);animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{box-shadow:0 0 0 0 rgba(214,158,46,.45)}50%{box-shadow:0 0 0 8px rgba(214,158,46,0)}}
+.xcard{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:8px 0;text-decoration:none;color:inherit;transition:all .18s}
+.xcard:hover{transform:translateX(4px);border-color:var(--acc)}
+.xcard .ar{color:var(--acc);font-size:17px}
+.dimbar{height:7px;border-radius:4px;background:#edf1f7;overflow:hidden;margin-top:2px}
+.dimbar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--teal),#63b3ed)}
+/* ---- 校徽与特点句 ---- */
+.shead{display:flex;gap:10px;align-items:center;padding-right:72px}
+.slogo{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line);flex:none;padding:3px}
+.slogo.big{width:56px;height:56px;padding:4px}
+.tagl{margin-top:8px;font-size:12.5px;color:var(--teal);font-weight:600;line-height:1.45}
+/* ---- 校园照片墙 ---- */
+.pwall{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pwall img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.pwall.n4 img:first-child{grid-column:span 2}
+@media(max-width:640px){.pwall{grid-template-columns:repeat(2,1fr)}.pwall.n4 img:first-child{grid-column:auto}}
+/* ---- iPhone/移动端适配：防溢出、横向可滚、字号收紧 ---- */
+@media(max-width:640px){
+  body{line-height:1.65}
+  .wrap{padding:14px 12px 56px}
+  header.top{padding:26px 12px 22px}
+  header.top h1{font-size:19px}
+  header.top .headline{font-size:14.5px;padding:10px 13px}
+  nav{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  .card{padding:14px 13px;margin:12px 0;border-radius:14px}
+  h2{font-size:15.5px}
+  table{font-size:12.5px}
+  th,td{padding:6px 7px;min-width:0}
+  th:first-child,td:first-child{min-width:4.5em}
+  .tscroll{margin:8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .tscroll table{min-width:340px}
+  .tscroll.w4 table{min-width:540px}
+  .tscroll.w6 table{min-width:680px}
+  ul{padding-left:18px}
+  li{font-size:13.5px}
+  img{max-width:100%;height:auto}
+  .kpi{font-size:22px}
+  .scard{padding:14px 13px 12px}
+  .scard .nm{font-size:14.5px}
+  .scard .score{font-size:21px;top:12px;right:13px}
+  .shead{padding-right:60px}
+  .xcard{padding:12px 13px}
+  .xcard span{min-width:0}
+  .chips{gap:6px}
+  .chip{padding:6px 12px;font-size:12.5px}
+}
+</style></head><body>
+<header class="top"><div class="wrap"><h1>麦兜 2–6 岁择校模型 · 行动与思想分线</h1>
+<p>麦兜（2024.9.30 生）· 2027/28 深圳过渡｜2028/29 香港入园｜模型更新 2026-10-30</p><div class="headline">幼儿日常层 → 长期路径层｜2027 深圳过渡与 2028 香港入园分开排序｜未知不补分</div></div></header>
+<nav><a href="index.html">← 总览</a></nav>
+<div class="wrap">
+<div class="card"><h2>结论先行：先日常，后路径；先证据，后总分</h2>
+<p><b>原八维不再单独决定幼儿园优先级。</b>它保留为长期路径层；新增的幼儿日常层先回答“麦兜每天如何生活、学习、运动和与人相处”。关键证据不足时，只发布研究优先序，不出最终加权总分。</p>
+<p><b>当前时间线分开：</b>2027/28 深圳过渡年，任务是平稳生活、英语保温和多运动；2028/29 香港正式入园，才同时比较长期路径。两个榜单用途不同，不混排。</p></div>
+
+<div class="card"><h2>六条模型纪律</h2><ul><li>先过幼儿日常层，再比较长期路径层；直升、声誉和圈子不得救回明显不合格的日常体验。</li><li>关键维度缺失时标为“待核”，不按 0 分或中性分处理；教师互动未核验前不出最终加权总分。</li><li>当前只发布研究优先序：决定先看哪所、问什么、何时申请，不等于最终就读排名。</li><li>2027 深圳过渡年的任务是平稳生活、英语保温和多运动；2028 香港正式入园才同时比较长期路径。</li><li>官津／公立、本地私立、国际私立是路径组合，不是质量等级；类别不得代替具体学校评价。</li><li>体育看日常身体活动和后续教练生态，不能用大校园、校队数量或国际学校标签替代。</li></ul></div>
+<div class="card"><h2>第一层：幼儿日常（实地核验后计分）</h2><div class="tscroll w4"><table><tr><th>幼儿日常维度</th><th>权重</th><th>要回答的问题</th><th>证据要求</th></tr><tr><td>教师互动与情绪安全</td><td>25%</td><td>教师如何回应哭闹、冲突、不同意见和节奏较慢的孩子？</td><td>现场观察＋教师留任记录＋具体情境追问；所有学校当前均须实地核验</td></tr><tr><td>自由游戏与自主探索</td><td>20%</td><td>孩子每天有多少时间自主选择、持续游戏和完成真实探索？</td><td>看一日流程和真实课堂，不以 IB、EYFS、Reggio、蒙氏标签代替观察</td></tr><tr><td>运动、户外与身体发展</td><td>20%</td><td>孩子每天实际跑跳、攀爬、玩球和户外活动多少？</td><td>实际分钟数＋场地使用率＋雨天安排＋教师参与；体育与艺术分开评价</td></tr><tr><td>真实语言与同伴环境</td><td>15%</td><td>孩子在自由游戏和课间真实说什么语言？同伴互动是否自然？</td><td>观察儿童，而非只问授课语言或外教配置</td></tr><tr><td>个别照顾与节奏适配</td><td>10%</td><td>师生比、混龄方式和教师反馈能否支持麦兜当时的节奏？</td><td>当期班额＋实际在场成人＋对班内较小／较大孩子的差异化安排</td></tr><tr><td>通勤与家庭可持续性</td><td>10%</td><td>通勤、学费和父母时间是否允许家庭长期维持睡眠、运动与陪伴？</td><td>门到门计时＋全年现金支出＋父母每周可用时间；居住定案后重算</td></tr></table></div>
+<p class="mut">权重用于实地信息采集后的评分。教师互动等关键项缺失时不归零、不按中性补齐，并暂停最终总分。</p></div>
+<div class="card"><h2>第二层：长期路径（沿用原八维）</h2><div class="tscroll"><table><tr><th>长期路径维度</th><th>原权重</th></tr><tr><td>声誉与出口</td><td>10%</td></tr><tr><td>启蒙理念与体系</td><td>20%</td></tr><tr><td>英语环境</td><td>15%</td></tr><tr><td>软硬件与师生比</td><td>10%</td></tr><tr><td>直升确定性</td><td>15%</td></tr><tr><td>体育艺术</td><td>10%</td></tr><tr><td>圈子</td><td>10%</td></tr><tr><td>质价比</td><td>10%</td></tr></table></div>
+<p class="mut">原八维用于比较路径、成本和选择权；不得用直升、声誉或圈子抵销日常层的明显不适配。</p></div>
+
+<div class="card"><h2>2027/28 深圳过渡园 · 研究优先序</h2>
+<p>目标不是一年里买最贵的课程，而是用可承受成本获得良好日常、英语保温与运动空间。A1＝首轮推进；A2＝专项核验；B＝保留；C＝暂缓。</p>
+<div class="tscroll w6"><table><tr><th>层级</th><th>学校</th><th>当前已知</th><th>关键缺口</th><th>行动</th><th>证据状态</th></tr><tr><td>A1</td><td>曦龙幼儿园</td><td>AMI 蒙氏、混龄、IC 班可收；收费有政府备案，约 6 万元/年，适合控制过渡年成本</td><td>英语真实浓度、户外与自由运动、教师稳定性、2027 当期学位</td><td>首批预约参观；若日常互动与运动达标，列过渡年质价比优先项</td><td>中：收费与班别较实，课堂证据不足</td></tr><tr><td>A1</td><td>方方乐趣中英文（幼儿部）</td><td>港系双语、费用约 5–6 万元/年，符合过渡年英语保温与成本目标</td><td>民转公后双语模式是否存续、外教稳定性、2027 收费和学位</td><td>首批电话核实转型结果；只有双语存续获得明确答复后才保留 A1</td><td>中低：核心模式处于变动期</td></tr><tr><td>A2</td><td>半岛金蕾幼儿园</td><td>罗湖蒙氏路线，国际班外教全天带班的公开口径，与理念和英语目标相容</td><td>费用主要为旧口径、外教是否真实全天带班、户外和教师互动</td><td>列入第二批参观；先核当期费用、班别和外教安排</td><td>低至中：公开资料偏旧</td></tr><tr><td>A2</td><td>普林斯顿国际创科幼儿园</td><td>体育特色、外教配置和 Toddler 小班公开口径，值得因麦兜运动兴趣单独验证</td><td>体育是课程标签还是每日真实运动、费用旧、师生比和教师稳定性</td><td>作为体育专项观察对象；不因“体育特色”直接支付高端溢价</td><td>低至中：费用与课堂均需更新</td></tr><tr><td>B</td><td>维多利亚幼儿园（深圳）</td><td>IB 老牌、品牌熟悉，与用户香港 VEO 经历有认知连续性</td><td>公开费用差异很大、各园区实际课程和语言环境、2027 班别</td><td>先核校区与收费，再决定是否参观；不以品牌熟悉度代替日常证据</td><td>低：关键口径冲突</td></tr><tr><td>B</td><td>就近公办／普惠园</td><td>低成本、就近和本地同伴环境；可把家庭时间与现金留给英语和运动</td><td>具体园所教师、户外、英语支持方式和 2027 学位</td><td>按实际居住地采样 2–3 所；若日常体验更好，可升级为正式选项而非兜底</td><td>待逐园核实，类别不打分</td></tr><tr><td>C</td><td>科发／金生及其他高价园</td><td>课程配置丰富，但部分价格已接近香港国际校</td><td>一年过渡是否产生足够增量、日常证据和实际费用</td><td>默认不进过渡年主线；只有明确延长深圳停留年限才重评</td><td>策略性暂缓，不是质量否定</td></tr><tr><td>备用</td><td>SWIS 深外国际部</td><td>父母一方为港澳台居民即可的公开招生口径，适合作为长期留深的国际路径备用</td><td>幼儿四岁班起，2027 年龄不适用；cutoff、学位与长期费用</td><td>不作为 2027 过渡园；仅在“2028 后仍留深圳”情景下重新启动</td><td>身份路径较清，入学年份受限</td></tr></table></div></div>
+
+<div class="card"><h2>2028/29 香港正式入园 · 研究优先序</h2>
+<p>A1＝优先补齐证据与书面申请；A2＝主力比较；B1/B2＝条件保留；观察／远期不进入当前承诺。此顺序是研究行动排序，不是学校质量或最终就读排名。</p>
+<div class="tscroll w6"><table><tr><th>层级</th><th>学校</th><th>当前已知</th><th>关键缺口</th><th>行动</th><th>证据状态</th></tr><tr><td>A1</td><td>ICHK 康乐园</td><td>专用大校园、森林学校、社区和户外体验有实地证据；每日普通话；2028/29 Reception 为校方给出的路径</td><td>教师互动、每日实际户外分钟数、Reception 学位与申请节点、长期中学出口</td><td>保持最高研究优先级；二次参观补齐日常量表，并书面确认 2028 申请</td><td>中高：校园有亲历，课堂与当年招生待核</td></tr><tr><td>A1</td><td>HKA 香港学堂</td><td>师生比 1:6、专用校园、3–18 岁一址一贯；2028/29 Pre-K1 正读路径明确</td><td>中文仅附加语种、费用、每日户外和教师互动、2027 秋申请细节</td><td>按 2028 正读准备，2027 秋开闸即行动；不安排依赖每日通勤的 Playgroup</td><td>中高：路径明确，日常证据有限</td></tr><tr><td>A1</td><td>ESF 西沙启新书院幼稚园</td><td>英基体系、IB 路径、直通 RCHK 的公开规则、新界动线和相对质价比</td><td>新校无往绩；原 2027 申请在当前时间线下能否延后、2028 班别与是否须重递</td><td>先取得校方书面答复，不假设原申请自动保留；同步核实户外和师生配置</td><td>中：体系强，具体入学状态待核</td></tr><tr><td>A2</td><td>Mulberry House 懋柏礼</td><td>Reggio×EYFS、英普双母语同班、森林学校／户外课程、白石角地理匹配</td><td>每日户外占比、教师稳定性、升小出口、2028 班别与费用</td><td>列为理念与双语对照组参观；与 ICHK／HKA 使用同一日常量表</td><td>中：课程较清楚，长期与课堂证据不足</td></tr><tr><td>A2</td><td>思贝礼 Shrewsbury</td><td>EYFS、HQP 50/50 双语可选、专用大校园；2028/29 Nursery 月龄最大端</td><td>首年现金与资本证规则、13 岁后出口、教师互动和实际户外</td><td>按校方既有口径 2027 年 5 月开闸即递；参观时重点核 HQP 真实运行</td><td>中高：入学窗口书面确认</td></tr><tr><td>A2</td><td>维多利亚 VEO／VIC</td><td>IB PYP、两文三语、VSA 优先录取、多校区，长期路径较完整</td><td>户外普遍有限、优先不等于保证、2028 多为 K2 插班且取决于学额</td><td>2027 秋按目标校区重核；若日常户外不达标，不得仅凭 VSA 路径升到 A1</td><td>中：路径清晰，2028 学额不确定</td></tr><tr><td>B1</td><td>Box Hill 博士山</td><td>全英沉浸、师生比约 1:6–1:8、价格较低、新界东校区</td><td>无长期直升、实际户外、2028 学额和教师稳定性</td><td>保留为质价比选项；若日常体验优于高价校，可升级，不因品牌弱而降级</td><td>中低：公开配置较好，实证不足</td></tr><tr><td>B1</td><td>学之园</td><td>双语、升小体系成熟、迎海校区地理匹配、费用相对可控</td><td>无自有户外、升学导向与家庭理念的匹配、2028 K2 插班学额</td><td>仅在实际课堂、游戏和户外通过日常门槛后保留；不以升小战绩单项升级</td><td>中：出口较清楚，幼儿日常待核</td></tr><tr><td>B2</td><td>SIS 新加坡国际</td><td>学术、双语、体育设施和 2028/29 PY1 路径</td><td>港岛通勤、学业氛围、债券与麦兜适配</td><td>只有学术与体育收益足以覆盖通勤和适配成本时才升级</td><td>中：长期优势明确，当前地理成本高</td></tr><tr><td>B2</td><td>YCIS 耀中</td><td>中英双教师、长期一贯、2028 四岁班可入</td><td>长期费用、实际户外、校区通勤和当期师生配置</td><td>若双语优先级上升且家庭收入验证通过，再进入正式比较</td><td>中：双语强，成本与日常证据待核</td></tr><tr><td>观察</td><td>CIS 汉基／德瑞 GSIS</td><td>2028 年龄路径可研究</td><td>学术强度、麦兜适配、费用、通勤和幼儿段真实课堂</td><td>2027 秋再评估，不在当前提前支付品牌溢价或做心理锁定</td><td>信息不足，暂不进入主排序</td></tr><tr><td>可行路径</td><td>就近官津／公立园</td><td>本地社区、粤语、低成本；2028 可能涉及 K2 插班</td><td>具体园所质量、英语、户外和插班学额均因校而异</td><td>居住定案后采样 2–3 所；若日常体验更强，可成为正式选择，不默认排末位</td><td>不打类别分，等待具体园所</td></tr><tr><td>远期</td><td>Malvern 墨尔文主校</td><td>白石角主校和 IB 长期路径保留研究价值</td><td>已放弃 2027 PN，不能再使用旧“读满两年保 Prep 1”的假设</td><td>移出 2028 主排序；按 2030 Prep 1 或其他实际入口重新核实</td><td>旧时间锁已不适用于当前路径</td></tr></table></div></div>
+
+<div class="card"><h2>当前行动时间表</h2><div class="tscroll"><table><tr><th>时间</th><th>动作</th></tr><tr><td>现在–2026 Q4</td><td>深圳过渡园只推进 3–4 所首轮核验：曦龙、方方乐趣、半岛金蕾、普林斯顿；先问当期费用、班别、外教稳定性、户外，再预约参观。</td></tr><tr><td>2027 上半年</td><td>确定过渡园；家庭继续英语保温和多项目运动。若身份批出，可询问香港插班，但不为了抢几个月入学而牺牲适配。</td></tr><tr><td>2027 年 5 月</td><td>按现有校方口径启动思贝礼 2028/29 申请。</td></tr><tr><td>2027 年秋</td><td>集中处理 HKA、SIS、ICHK、ESF、VEO 等 2028 入学书面核验与申请；CIS／德瑞届时再评。</td></tr><tr><td>每次参观后</td><td>填写六项幼儿日常量表；教师互动和实际户外仍空缺的学校，不出最终就读结论。</td></tr></table></div></div>
+<div class="card"><h2>所有学校共用的七问</h2><ol><li>今天这个班的一日流程是什么？自由游戏、教师引导、户外分别多少分钟？</li><li>孩子哭闹、拒绝参与或与同伴冲突时，教师具体怎么处理？请举最近一个例子。</li><li>上学年本班主教和助教是否稳定？实际每天在班的成人有几位？</li><li>课间和自由游戏中，孩子彼此说什么语言？</li><li>跑、跳、攀爬和玩球分别在哪里进行？雨天如何安排？</li><li>对班内较小或较大的孩子，教师会调整什么，而不是只要求跟随统一节奏？</li><li>门到门通勤和全年现金支出是多少？是否会挤压睡眠、运动和亲子时间？</li></ol></div>
+
+<div class="card"><h2>思想线：保留讨论，但不直接改申请动作</h2><ul><li>教育目标不是找到一项永远不会被 AI 替代的技能，而是让孩子逐步拥有选择、判断、行动和负责的能力。</li><li>择校是在分配孩子的时间、家庭的注意力、现金和未来选择权，不是在购买一个身份标签。</li><li>体育首先是身体经验和人格教育，其次才是升学资产或职业路径；海外是工具，不是目标。</li><li>理念只有被翻译成可观察行为并取得证据后，才进入行动模型；否则留在思想线继续讨论，不直接改学校排序。</li></ul></div>
+<div class="card"><h2>证据边界</h2><ul class="src"><li>旧八维与学校事实来自现有 report_data_1..5.py、make_charts.py 及 build_report.py，最新时间线以报告内 2026-10 更新为准。</li><li>深圳多所学校费用和课程来自公开或媒体口径，已逐校标为待核；未进行电话或实地验证的内容不得视为当前事实。</li><li>本模型不把课程名称、校园面积、学费或升学出口直接等同于幼儿日常质量。</li></ul></div>
+</div></body></html>
